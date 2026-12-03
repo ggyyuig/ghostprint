@@ -1,0 +1,21 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "verify-scanner-on-save",
+      "description": "Run deterministic scanner tests after detection code changes.",
+      "trigger": "PostFileSave",
+      "matcher": "src/lib/.*\\.(ts|tsx)$",
+      "action": { "type": "command", "command": "pnpm test -- --runInBand" },
+      "timeout": 120
+    },
+    {
+      "name": "check-build-on-app-save",
+      "description": "Keep the judging build healthy while the UI evolves.",
+      "trigger": "PostFileSave",
+      "matcher": "src/.*\\.(ts|tsx|css)$",
+      "action": { "type": "command", "command": "pnpm build" },
+      "timeout": 120
+    }
+  ]
+}
