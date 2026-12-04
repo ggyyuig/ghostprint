@@ -28,8 +28,8 @@ The repository includes the project spec, steering file, and quality hooks under
 The intended engineering loop is documented in `KIRO_USAGE.md`: spec first, persistent privacy/accessibility steering, and tests/build hooks after source edits. The scanner is pure TypeScript and includes deterministic tests plus property-based checks for overlap handling, unicode offsets, idempotence, and redaction leakage.
 
 ## Links to fill before Devpost submission
-- Public GitHub repository: `REPLACE_WITH_PUBLIC_GITHUB_URL`
-- Working app URL: `REPLACE_WITH_PUBLIC_APP_URL`
+- Public GitHub repository: `https://github.com/ggyyuig/ghostprint`
+- Working app URL: `https://ggyyuig.github.io/ghostprint/`
 - Public YouTube demo (<3 minutes recommended): `REPLACE_WITH_PUBLIC_YOUTUBE_URL`
 - Optional social post: `REPLACE_OR_DELETE`
 - Optional blog post: `REPLACE_OR_DELETE`
